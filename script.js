@@ -4,7 +4,7 @@ let secretNumber = Math.trunc(Math.random() * 20) + 1
 let score = 10
 let highScore = 0
 
-console.log(secretNumber);
+// console.log(secretNumber);
 
 // Step 2: Game Logic 
 // addEventListener
